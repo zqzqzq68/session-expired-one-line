@@ -4,6 +4,8 @@
 The program writes exactly one line of text to /output/entry.txt.
 The line is a fixed string: deterministic, no input, no network,
 no randomness, so every run produces the same bytes.
+Scoring contract: the punchline word ("nowhere") must land at the
+end of the line, and the output must stay a single line of at most 199 characters.
 """
 
 import os
